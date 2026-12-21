@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b52">
+  <title>Petualangan Membaca | Jelajah Dunia Teks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Petualangan Membaca">
+      <span class="brand-mark">✦</span><span>PETUALANGAN <b>MEMBACA</b></span>
+    </a>
+    <div class="top-right">
+      <div class="progress-wrap"><span id="progressLabel">Petualangan dimulai</span><div class="progress-track"><i id="progressBar"></i></div></div>
+      <button class="sound-btn" id="soundBtn" title="Suara" aria-label="Aktifkan atau matikan suara">♫</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <section class="screen active" id="homeScreen">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="spark">✦</span> MISI BESAR PARA PENJELAJAH KATA</div>
+        <h1>Petualangan<br><em>Membaca!</em></h1>
+        <p class="hero-lead">Buka buku ajaib, ikuti jejak Raka dan Nara, lalu temukan keseruan di setiap kata dan cerita.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="startBtn">Mulai Petualangan <span>➜</span></button>
+          <button class="btn btn-ghost" id="howBtn">Cara bermain</button>
+        </div>
+        <div class="hero-foot"><span>📖</span> Baca • Temukan • Ceritakan</div>
+      </div>
+      <div class="hero-art">
+        <div class="sun-glow"></div><div class="floating-star star-a">✦</div><div class="floating-star star-b">✧</div>
+        <div class="cloud cloud-a"></div><div class="cloud cloud-b"></div>
+        <div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="storybook">
+          <div class="book-spine"></div>
+          <div class="book-page left-page"><span class="page-sun">☀</span><span class="page-leaf">❧</span></div>
+          <div class="book-page right-page"><span class="page-star">✦</span><span class="page-rainbow">⌒</span></div>
+          <div class="book-title">DUNIA<br><b>KATA</b></div>
+          <div class="book-pop">✦</div>
+        </div>
+        <div class="character character-raka"><div class="hair"></div><div class="face"><i></i><i></i><b></b></div><div class="body boy"></div><div class="arm arm-left"></div><div class="arm arm-right"></div><div class="leg leg-left"></div><div class="leg leg-right"></div><span class="character-name">RAKA</span></div>
+        <div class="character character-nara"><div class="hair"></div><div class="clip">✦</div><div class="face"><i></i><i></i><b></b></div><div class="body girl"></div><div class="arm arm-left"></div><div class="arm arm-right"></div><div class="leg leg-left"></div><div class="leg leg-right"></div><span class="character-name">NARA</span></div>
+        <div class="art-caption">Satu buku, banyak petualangan!</div>
+      </div>
+    </section>
+
+    <section class="screen" id="howScreen">
+      <div class="section-heading"><span class="eyebrow">SEBELUM BERANGKAT</span><h2>Bagaimana cara bermain?</h2><p>Ikuti langkah sederhana ini. Setiap misi akan membawamu lebih dekat menjadi penjelajah membaca!</p></div>
+      <div class="how-grid">
+        <article class="how-card"><div class="how-icon">🧭</div><h3>Jelajahi</h3><p>Pilih misi pada peta petualangan.</p></article>
+        <article class="how-card"><div class="how-icon">👀</div><h3>Amati dan baca</h3><p>Baca kata, kalimat, dan teks dengan teliti.</p></article>
+        <article class="how-card"><div class="how-icon">🖱️</div><h3>Coba sendiri</h3><p>Klik pilihan atau susun kata untuk menyelesaikan tantangan.</p></article>
+        <article class="how-card"><div class="how-icon">⭐</div><h3>Kumpulkan bintang</h3><p>Selesaikan misi dan rayakan usahamu.</p></article>
+      </div>
+      <div class="center-actions"><button class="btn btn-primary" id="howStart">Aku Siap! ➜</button><button class="btn btn-ghost back-home">Kembali</button></div>
+    </section>
+
+    <section class="screen" id="mapScreen">
+      <div class="map-heading"><div><span class="eyebrow">PETA PENJELAJAHAN</span><h2>Pilih tujuanmu, Penjelajah!</h2><p>Selesaikan misi secara berurutan untuk membuka seluruh perjalanan.</p></div><div class="score-pill">⭐ <b id="starCount">0</b> bintang</div></div>
+      <div class="map-board">
+        <div class="map-route"></div>
+        <button class="map-stop stop-one unlocked" data-go="mission1"><span class="stop-icon">🔤</span><b>Rangkai Bunyi</b><small>Misi 1</small><i>✓</i></button>
+        <button class="map-stop stop-two locked" data-go="mission2"><span class="stop-icon">🌿</span><b>Jelajah Kata</b><small>Misi 2</small><i>🔒</i></button>
+        <button class="map-stop stop-three locked" data-go="mission3"><span class="stop-icon">🌉</span><b>Baca Kalimat</b><small>Misi 3</small><i>🔒</i></button>
+        <button class="map-stop stop-four locked" data-go="mission4"><span class="stop-icon">📚</span><b>Ruang Bacaan</b><small>Misi 4</small><i>🔒</i></button>
+        <button class="map-stop stop-five locked" data-go="mission5"><span class="stop-icon">🏰</span><b>Temukan Makna</b><small>Misi 5</small><i>🔒</i></button>
+        <div class="map-deco deco-tree">🌳</div><div class="map-deco deco-flower">🌼</div><div class="map-deco deco-house">🏡</div><div class="map-deco deco-cloud">☁️</div>
+      </div>
+      <div class="map-bottom"><span>💡 Tip: baca petunjuk sebelum menjawab.</span><button class="btn btn-ghost back-home">Keluar ke awal</button></div>
+    </section>
+
+    <section class="screen mission-screen" id="mission1">
+      <div class="mission-top"><button class="text-back" data-map>← Peta</button><span class="mission-tag">MISI 1 / 5</span><span class="mini-stars">⭐ <b class="star-live">0</b></span></div>
+      <div class="mission-layout">
+        <div class="mission-intro"><span class="mission-emoji">🔤</span><span class="eyebrow">GERBANG HUTAN KATA</span><h2>Rangkai Bunyi,<br><em>Jadilah Kata!</em></h2><p>Yuk, gabungkan suku kata berikut. Pilih jawaban yang membentuk kata dengan benar.</p><div class="speech">“Ayo baca perlahan. Kamu pasti bisa!”<b>— Raka</b></div></div>
+        <div class="activity-card">
+          <div class="activity-kicker">TANTANGAN 1 <span id="wordProgress">1 dari 3</span></div>
+          <h3>Gabungkan suku kata ini</h3>
+          <div class="syllables"><span id="syllableA">GI</span><b>+</b><span id="syllableB">GI</span></div>
+          <p class="question-hint">Kata apakah yang terbentuk?</p>
+          <div class="choice-grid" id="wordChoices"></div>
+          <div class="feedback" id="wordFeedback" aria-live="polite">Pilih salah satu jawaban di atas.</div>
+          <button class="btn btn-primary next-btn" id="wordNext" disabled>Berikutnya ➜</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen mission-screen" id="mission2">
+      <div class="mission-top"><button class="text-back" data-map>← Peta</button><span class="mission-tag">MISI 2 / 5</span><span class="mini-stars">⭐ <b class="star-live">0</b></span></div>
+      <div class="mission-layout">
+        <div class="mission-intro"><span class="mission-emoji">🌿</span><span class="eyebrow">TAMAN KOSAKATA</span><h2>Jelajah<br><em>Kosakata!</em></h2><p>Setiap kata punya makna. Baca kata, amati gambar, lalu pilih arti yang paling tepat.</p><div class="speech">“Kata baru membuat pengetahuan kita bertambah!”<b>— Nara</b></div></div>
+        <div class="activity-card">
+          <div class="activity-kicker">TANTANGAN 2 <span id="vocabProgress">1 dari 3</span></div>
+          <div class="vocab-picture" id="vocabPicture">🦷</div>
+          <h3 id="vocabWord">GIGI</h3><p class="question-hint">Apa arti kata tersebut?</p>
+          <div class="choice-list" id="vocabChoices"></div>
+          <div class="feedback" id="vocabFeedback" aria-live="polite">Pilih arti kata yang tepat.</div>
+          <button class="btn btn-primary next-btn" id="vocabNext" disabled>Berikutnya ➜</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen mission-screen" id="mission3">
+      <div class="mission-top"><button class="text-back" data-map>← Peta</button><span class="mission-tag">MISI 3 / 5</span><span class="mini-stars">⭐ <b class="star-live">0</b></span></div>
+      <div class="mission-layout">
+        <div class="mission-intro"><span class="mission-emoji">🌉</span><span class="eyebrow">JEMBATAN KALIMAT</span><h2>Baca dengan<br><em>Nyaring!</em></h2><p>Perhatikan kalimat berikut. Bacalah perlahan, dari awal sampai tanda titik.</p><div class="speech">“Membaca dengan teliti membantu kita memahami isi kalimat.”<b>— Raka</b></div></div>
+        <div class="activity-card reading-card">
+          <div class="activity-kicker">LATIHAN MEMBACA <span>3 kalimat</span></div>
+          <div class="sentence-stage"><div class="sentence-number" id="sentenceNumber">01</div><p id="sentenceText">Gigi membantu kita mengunyah makanan.</p><button id="readAloud" class="audio-button">🔊 Dengarkan contoh</button></div>
+          <div class="sentence-controls"><button class="btn btn-ghost" id="sentencePrev" disabled>← Sebelumnya</button><button class="btn btn-primary" id="sentenceNext">Kalimat berikutnya ➜</button></div>
+          <div class="reading-tip">📌 Tip membaca: perhatikan huruf kapital di awal kalimat dan tanda titik di akhir kalimat.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen mission-screen" id="mission4">
+      <div class="mission-top"><button class="text-back" data-map>← Peta</button><span class="mission-tag">MISI 4 / 5</span><span class="mini-stars">⭐ <b class="star-live">0</b></span></div>
+      <div class="mission-layout">
+        <div class="mission-intro"><span class="mission-emoji">📚</span><span class="eyebrow">PERPUSTAKAAN AJAIB</span><h2>Ayo Membaca<br><em>Teks Eksposisi!</em></h2><p>Teks eksposisi menyampaikan informasi atau pengetahuan tentang suatu hal. Bacalah teks berikut dengan saksama.</p><div class="speech">“Cari informasi penting di dalam bacaan!”<b>— Nara</b></div></div>
+        <div class="activity-card text-card">
+          <div class="activity-kicker">BACAAN UTAMA <span>TEKS INFORMASI</span></div>
+          <div class="book-reading">
+            <div class="book-label">📖 BACA DAN PAHAMI</div>
+            <h3>Ayo, Jaga Kesehatan Gigimu!</h3>
+            <p>Gigi memiliki peran penting bagi tubuh kita. Gigi membantu mengunyah makanan agar lebih mudah ditelan. Gigi juga membantu kita mengucapkan kata dengan jelas.</p>
+            <p>Kita perlu menjaga kesehatan gigi setiap hari. Caranya adalah menyikat gigi pada pagi hari dan sebelum tidur. Gunakan sikat gigi dan pasta gigi yang sesuai. Selain itu, kurangi makanan dan minuman yang terlalu manis.</p>
+            <p>Gigi yang bersih dan sehat membuat kita lebih nyaman saat makan dan berbicara. Karena itu, jangan lupa merawat gigimu, ya!</p>
+          </div>
+          <div class="read-actions"><button class="btn btn-ghost" id="textReadAloud">🔊 Dengarkan bacaan</button><button class="btn btn-primary" id="finishReading">Aku sudah membaca ➜</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen mission-screen" id="mission5">
+      <div class="mission-top"><button class="text-back" data-map>← Peta</button><span class="mission-tag">MISI 5 / 5</span><span class="mini-stars">⭐ <b class="star-live">0</b></span></div>
+      <div class="mission-layout">
+        <div class="mission-intro"><span class="mission-emoji">🔎</span><span class="eyebrow">KASTEL PENGETAHUAN</span><h2>Temukan<br><em>Informasi!</em></h2><p>Saat membaca, kita dapat menemukan gagasan utama dan informasi pendukung. Yuk, buktikan pemahamanmu!</p><div class="speech">“Baca kembali teks jika kamu perlu!”<b>— Nara</b></div></div>
+        <div class="activity-card quiz-card">
+          <div class="activity-kicker">TANTANGAN PEMAHAMAN <span id="quizProgress">1 dari 3</span></div>
+          <div class="quiz-label">PERTANYAAN <b id="quizNumber">1</b></div>
+          <h3 id="quizQuestion">Apa gagasan utama bacaan tersebut?</h3>
+          <div class="choice-list" id="quizChoices"></div>
+          <div class="feedback" id="quizFeedback" aria-live="polite">Pilih jawaban yang menurutmu tepat.</div>
+          <button class="btn btn-primary next-btn" id="quizNext" disabled>Berikutnya ➜</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="finishScreen">
+      <div class="finish-card">
+        <div class="confetti">✦　✧　⭐　✧　✦</div><div class="trophy">🏆</div>
+        <span class="eyebrow">MISI BERHASIL DISELESAIKAN</span>
+        <h2>Hebat, Penjelajah!</h2>
+        <p>Kamu sudah menjelajahi kata, membaca kalimat, memahami teks, dan menemukan informasi penting.</p>
+        <div class="final-score"><strong id="finalStars">0</strong><span>⭐ bintang terkumpul</span></div>
+        <div class="finish-actions"><button class="btn btn-primary" id="backMapFinish">Lihat Peta ➜</button><button class="btn btn-ghost" id="restartBtn">Ulangi Petualangan</button></div>
+        <div class="finish-note">Teruslah membaca. Setiap halaman menyimpan pengetahuan baru!</div>
+      </div>
+    </section>
+  </main>
+  <footer><span>✦ PETUALANGAN MEMBACA</span><span>Belajar membaca dengan gembira</span></footer>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
